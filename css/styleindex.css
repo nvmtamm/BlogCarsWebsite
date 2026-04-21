@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  border: 4px solid #558db0;
+}
+.footer {
+  background-color: #0bc0c3;
+  padding: 20px 0;
+  text-align: center;
+  color: white;
+}
+/* ================================================= Destop ========================================= */
+@media screen and (min-width: 768px) {
+  /* ==== Header ===== */
+  .header {
+    margin: 0;
+  }
+  .logo img {
+    width: 15vw;
+    margin: 20px;
+  }
+  .search {
+    margin-top: 50px;
+  }
+  /* =========== Menu========= */
+  .menu {
+    display: flex;
+    justify-content: center;
+    background-color: #0bc0c3;
+    margin-bottom: 20px;
+  }
+  .navbar {
+    margin: 0;
+  }
+  /* ========== Content Top ========== */
+  .ContentTop {
+    margin: 0;
+    padding: 20px 0;
+    padding-top: 0;
+  }
+  /* Content_Left */
+  .oto img {
+    width: 54vw;
+    margin-bottom: 10px;
+  }
+  .oto_child {
+    display: flex;
+    gap: 10px;
+  }
+  .oto_child img {
+    width: 26.65vw;
+  }
+  /* ============ Content_Right========= */
+  .content_Right {
+    padding: 0;
+    margin: 0;
+    padding-right: 20px;
+  }
+  .content_Right h1 {
+    padding: 0;
+    margin: 0;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #f67f13;
+  }
+  .content_Right h2 {
+    padding: 0;
+    margin: 0;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #f67f13;
+  }
+  .content_Right p {
+    text-align: justify;
+    font-size: medium;
+    line-height: 25px;
+  }
+  /* ======================================================== Content_Bottom========================= */
+  .Content_Bottom {
+    margin: 0;
+    padding: 10px;
+  }
+  .row_content_bottom {
+    margin: 0;
+  }
+  .Content_Bottom img {
+    width: 23vw;
+  }
+  .Content_Bottom h1 {
+    color: #f67f13;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .Content_Bottom h2 {
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    color: #0bc0c3;
+  }
+  .Content_Bottom p {
+    font-size: medium;
+    text-align: justify;
+    line-height: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  .Content_Bottom h4 {
+    font-style: italic;
+  }
+  .Content_Bottom h3 {
+    color: rgb(206, 40, 11);
+  }
+}
+/* ================================================= Mobile ========================================= */
+@media screen and (max-width: 768px) {
+  img {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  /* ==== Header ===== */
+  .logo {
+    display: flex;
+    justify-content: center;
+  }
+  .logo img {
+    width: 30vw;
+    height: 10vh;
+    margin: 10px;
+  }
+  .search {
+    margin: 20px 10px;
+    margin-top: 0;
+  }
+  .form-control {
+    height: 5vh;
+  }
+
+  /* ========== Content Top ========== */
+  .ContentTop {
+    margin: 0;
+    padding: 10px 0;
+    padding-top: 0;
+  }
+
+  /* ============ Content_Right========= */
+  .content_Right {
+    margin: 0;
+  }
+  .content_Right h1 {
+    padding: 0;
+    margin: 0;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #f67f13;
+  }
+  .content_Right h2 {
+    padding: 0;
+    margin: 0;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #f67f13;
+  }
+  .content_Right p {
+    text-align: justify;
+    font-size: medium;
+    line-height: 25px;
+  }
+  /* ======================================================== Content_Bottom========================= */
+  .row_content_bottom {
+    margin: 0;
+    padding: 0;
+  }
+
+  .Content_Bottom h1 {
+    padding: 0 10px;
+    color: #f67f13;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .Content_Bottom h2 {
+    padding: 0 10px;
+
+    font-size: 20px;
+    color: #0bc0c3;
+  }
+  .Content_Bottom p {
+    padding: 0 10px;
+    font-size: medium;
+    text-align: justify;
+    line-height: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  .Content_Bottom h4 {
+    padding: 0 10px;
+    font-style: italic;
+  }
+  .Content_Bottom h3 {
+    padding: 0 10px;
+    color: rgb(206, 40, 11);
+  }
+}
